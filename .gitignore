@@ -1,0 +1,5 @@
+RRA/
+myenv/
+.venv/
+vectorizer.pkl
+model.pkl
